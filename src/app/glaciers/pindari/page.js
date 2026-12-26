@@ -10,7 +10,6 @@ import {
   FaExternalLinkAlt,
   FaTimes,
   FaClock,
-  FaPlayCircle,
 } from "react-icons/fa";
 
 // Navbar and Footer are rendered globally by the root layout; this page only
@@ -26,119 +25,57 @@ const SHOW_2026_PHOTOS = false;
 const historicalImages = [
   {
     src: "/glaciers/pindari/historical/pindari-general-view.jpg",
-    year: "1886",
+    year: "1866",
     title: "General View, Back of Nanda Kot",
     caption:
-      "A 19th-century expedition photograph looking back toward Nanda Kot from the Pindari Glacier, dated 8th October 1886.",
+      "The glacier's ice front with the Nanda Kot massif behind, by John Edward Saché. A panorama joined from two album prints, each inscribed 8th October 1866.",
   },
   {
     src: "/glaciers/pindari/historical/pindari-valley.jpg",
-    year: "c. 1911–1924",
+    year: "Published 1924",
     title: "The Pindar Valley",
     caption:
-      "A plate from one of the early Kumaon travel guides, looking up the Pindar valley toward the glacier.",
+      "A plate from C. P. O'Leary's guidebook All About Naini Tal to the Pindari Glacier Through Kumaon (third edition, 1924).",
   },
   {
     src: "/glaciers/pindari/historical/phurkiya-campsite.jpg",
-    year: "c. early 1900s",
-    title: "A Rest-House Along the Trail",
+    year: "Published 1894",
+    title: "The Rest-House at Phurkiya",
     caption:
-      "Pilgrims and porters gathered outside a stone rest-house on the Pindari route, from Dr. K. Boeck's Himalaya Album.",
+      "A group gathered outside the stone rest-house at Phurkiya, the last halt before the glacier. Plate XII of Dr. Kurt Boeck's Himalaya Album.",
   },
   {
     src: "/glaciers/pindari/historical/shepherds-phurkiya.jpg",
-    year: "c. early 1900s",
-    title: "Local Guides",
+    year: "Published 1894",
+    title: "Shepherds of Kumaon",
     caption:
-      "A portrait of local guides in traditional dress, photographed along the Kumaon trail, from Dr. K. Boeck's Himalaya Album.",
-  },
-  {
-    src: "/glaciers/pindari/historical/pindari-colorized.jpg",
-    year: "19th century",
-    title: "Pindar-Gletscher, Hand-Coloured Sketch",
-    caption:
-      "A hand-coloured expedition sketch of the glacier and its valley, annotated in a surveyor's hand.",
+      "Three Kumaoni shepherds on the veranda of a rest-house. Plate XIII of Dr. Kurt Boeck's Himalaya Album.",
   },
   {
     src: "/glaciers/pindari/historical/pindari-anup-sah.jpg",
     year: "Sept 1964",
     title: "Pindari Glacier",
-    caption: "Photographed by Anup Sah in September 1964, a mid-century bridge between the archive and the present.",
+    caption:
+      "Photographed by Anup Sah in September 1964, with the icefall still feeding a tongue of ice on the valley floor.",
   },
 ];
 
 const maps = [
   {
     src: "/glaciers/pindari/maps/pindari-map.jpg",
-    title: "Pindari Glacier Survey Sketch",
-    caption: "A hand-drawn survey marking the snout, lateral moraines, Traill's Pass, and the surrounding peaks.",
-  },
-  {
-    src: "/glaciers/pindari/maps/himalayan-garhwal-east-1992.jpg",
-    title: "Garhwal-Himalaya-Ost, 1:150,000",
+    title: "Sketch Map of the Pindari Glacier",
     caption:
-      "A topographic survey map published by the Swiss Foundation for Alpine Research, based on Survey of India data.",
+      "A hand-drawn map from C. P. O'Leary's 1924 guidebook, marking the snout at 12,035 ft, the moraines, Traill's Pass, and the surrounding peaks.",
   },
   {
     src: "/glaciers/pindari/maps/nanda-devi-glaciers.jpg",
     title: "Glaciers of the Nanda Devi Region",
-    caption: "A labelled relief map placing the Pindar Glacier among its neighbouring ice fields.",
+    caption: "A modern relief map showing the Pindari (labelled “Pindar Glacier”, lower right) among its neighbours.",
   },
   {
     src: "/glaciers/pindari/maps/uk-glacier-river.jpg",
-    title: "Uttarakhand Glaciers &amp; River Basins",
-    caption: "A regional relief map showing how glacier-fed rivers thread through the state.",
-  },
-];
-
-const contemporaryImages = [
-  {
-    src: "/glaciers/pindari/contemporary/drone-still-1.jpg",
-    title: "The Glacier Valley, From the Air",
-    caption: "Drone still looking down the Pindari valley toward the snout.",
-  },
-  {
-    src: "/glaciers/pindari/contemporary/drone-still-2.jpg",
-    title: "Clouds Over the Upper Valley",
-    caption: "Monsoon cloud rolling through the upper reaches of the valley.",
-  },
-  {
-    src: "/glaciers/pindari/contemporary/drone-still-3.jpg",
-    title: "Phurkiya Meadow",
-    caption: "The Phurkiya campsite meadow, with the glacier visible in the distance.",
-  },
-];
-
-const droneFootage = [
-  {
-    title: "Glacier Close-Up",
-    description: "Low aerial pass over the glacier surface and crevasse fields.",
-    image: "/glaciers/pindari/drone-thumbs/glacier-close-up.jpg",
-    driveUrl: "https://drive.google.com/file/d/1TdFBtdy0XUSxxxS_SgJ4SRv1AqofOqpD/view?usp=drive_link",
-  },
-  {
-    title: "Glacier, Up Close",
-    description: "An updated close-up pass over the glacier surface.",
-    image: "/glaciers/pindari/drone-thumbs/glacier-up-close.jpg",
-    driveUrl: "https://drive.google.com/file/d/1wjMgfzR1mzkpegq1pVP4JYroAu6ohgPb/view?usp=drive_link",
-  },
-  {
-    title: "Glacier From a Distance",
-    description: "A wide establishing shot of the glacier within its valley.",
-    image: "/glaciers/pindari/drone-thumbs/glacier-from-distance.jpg",
-    driveUrl: "https://drive.google.com/file/d/1p4-0jy4NTt8dP-NplqcI1YYmhKmC530T/view?usp=drive_link",
-  },
-  {
-    title: "Khati: The Last Village",
-    description: "The last inhabited village before the trail climbs toward Pindari.",
-    image: "/glaciers/pindari/drone-thumbs/khati-last-village.jpg",
-    driveUrl: "https://drive.google.com/file/d/18gNOZ6GUxUBj8hA6DAx8v4qCOEhCvJJh/view?usp=drive_link",
-  },
-  {
-    title: "Surroundings of Pindari Glacier",
-    description: "The ridgelines and moraine fields that frame the glacier.",
-    image: "/glaciers/pindari/drone-thumbs/surroundings-of-pindari.jpg",
-    driveUrl: "https://drive.google.com/file/d/1p7xvCLI0AR67NP2Hr1-HVHYrfT8rYvZu/view?usp=drive_link",
+    title: "Glaciers and Rivers of Uttarakhand",
+    caption: "A modern relief map of the state, with glaciers in bright blue, rivers in darker blue, and district boundaries in yellow.",
   },
 ];
 
@@ -231,7 +168,7 @@ function CompareSlider({ beforeSrc, afterSrc, beforeLabel, afterLabel }) {
         max={100}
         value={position}
         onChange={(e) => setPosition(Number(e.target.value))}
-        aria-label="Slide to compare 2000 and 2025 satellite imagery"
+        aria-label="Slide to compare photographs from 1990 and 2026"
         className="absolute inset-0 w-full h-full opacity-0 cursor-ew-resize"
       />
     </div>
@@ -307,15 +244,9 @@ export default function PindariGlacierPage() {
 
   return (
     <div className="bg-glacier-background text-glacier-foreground min-h-screen">
-      {/* Hero Banner */}
+      {/* Hero Banner: plain gradient until the new close-up photographs are supplied */}
       <div className="relative w-full h-[640px] md:h-[520px] overflow-hidden">
-        <img
-          src="/glaciers/pindari/contemporary/drone-still-1.jpg"
-          alt="Aerial view of the Pindari Glacier valley"
-          className="w-full h-full object-cover object-top"
-          fetchPriority="high"
-        />
-        <div className="absolute inset-0 bg-gradient-to-t from-glacier-dark/90 via-glacier-dark/50 to-glacier-primary/40 flex items-end">
+        <div className="absolute inset-0 bg-gradient-to-t from-glacier-dark via-glacier-dark/80 to-glacier-primary flex items-end">
           <div className="px-6 md:px-16 max-w-7xl w-full mx-auto pb-12 md:pb-16">
             <motion.div
               className="flex items-center gap-2 text-white/90 mb-4"
@@ -342,8 +273,8 @@ export default function PindariGlacierPage() {
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.7, delay: 0.1 }}
             >
-              An open archive of one glacier&rsquo;s story, from an 1886 expedition photograph to today&rsquo;s
-              drone surveys, built to hold the evidence of what has changed and what is still to come.
+              An open archive of one glacier&rsquo;s story, from an 1866 photograph of its
+              ice front to the present day, built to hold the evidence of what has changed and what is still to come.
             </motion.p>
             <motion.div
               initial={{ opacity: 0, y: 20 }}
@@ -377,18 +308,18 @@ export default function PindariGlacierPage() {
               About Pindari Glacier
             </h2>
             <p className="text-lg md:text-xl text-glacier-foreground leading-relaxed">
-              Pindari is one of the most documented glaciers in the Kumaon Himalaya, photographed by
-              surveyors in 1886, sketched and written about by travellers through the early 1900s, revisited by
-              photographers through the 20th century, and now mapped from above by satellite and drone. Bringing
+              Pindari is one of the most documented glaciers in the Kumaon Himalaya, photographed
+              as early as 1866, sketched and written about by travellers through the early 1900s, and revisited by
+              photographers through the 20th century and into the present. Bringing
               that record together, side by side, makes the retreat impossible to miss. This page is a living
-              archive of that evidence: historical photographs, field maps, drone and satellite imagery, and the
+              archive of that evidence: historical photographs, field maps, repeat photography, and the
               books that first guided travellers here, with scientific papers and a fresh 2026 photo survey
               still to be added.
             </p>
           </div>
         </motion.section>
 
-        {/* Then & Now satellite comparison */}
+        {/* Then & Now photo comparison */}
         <motion.section
           className="w-full bg-glacier-dark py-16 md:py-20 px-6"
           variants={fadeInUp}
@@ -429,7 +360,7 @@ export default function PindariGlacierPage() {
           <div className="max-w-6xl mx-auto">
             <SectionHeader
               title="Historical Images"
-              description="From an 1886 expedition plate to a 1964 photograph, the earliest visual record of the glacier."
+              description="From an 1866 album photograph to a 1964 print, a visual record of the glacier and the trail to it."
             />
             <GalleryGrid items={historicalImages} onSelect={setLightbox} />
           </div>
@@ -447,88 +378,9 @@ export default function PindariGlacierPage() {
           <div className="max-w-6xl mx-auto">
             <SectionHeader
               title="Field Maps"
-              description="Survey sketches and topographic maps charting the glacier and the ridgelines around it."
+              description="A 1924 sketch map and modern relief maps placing the glacier among its peaks, neighbours, and rivers."
             />
-            <GalleryGrid items={maps} onSelect={setLightbox} columns="md:grid-cols-4" />
-          </div>
-        </motion.section>
-
-        {/* Contemporary / drone stills */}
-        <motion.section
-          className="w-full py-16 md:py-20 px-6"
-          variants={fadeInUp}
-          initial="hidden"
-          whileInView="visible"
-          transition={{ duration: 0.6 }}
-          viewport={{ once: true, amount: 0.2 }}
-        >
-          <div className="max-w-6xl mx-auto">
-            <SectionHeader
-              title="Pindari Today"
-              description="Contemporary aerial photographs of the glacier and its valley."
-            />
-            <GalleryGrid items={contemporaryImages} onSelect={setLightbox} />
-          </div>
-        </motion.section>
-
-        {/* Drone footage */}
-        <motion.section
-          className="w-full bg-glacier-light py-16 md:py-20 px-6"
-          variants={fadeInUp}
-          initial="hidden"
-          whileInView="visible"
-          transition={{ duration: 0.6 }}
-          viewport={{ once: true, amount: 0.2 }}
-        >
-          <div className="max-w-6xl mx-auto">
-            <SectionHeader
-              title="Drone Footage"
-              description="Full-resolution aerial clips of the glacier, hosted on Google Drive."
-            />
-            <div className="flex flex-wrap justify-center gap-6 md:gap-8">
-              {droneFootage.map((clip, idx) => {
-                const CardTag = clip.driveUrl ? motion.a : motion.div;
-                const linkProps = clip.driveUrl
-                  ? { href: clip.driveUrl, target: "_blank", rel: "noopener noreferrer" }
-                  : {};
-                return (
-                  <CardTag
-                    key={clip.title}
-                    {...linkProps}
-                    className="group w-full sm:w-[calc(50%-0.75rem)] md:w-[calc(33.333%-1.334rem)] bg-glacier-background rounded-2xl overflow-hidden shadow-md border border-glacier-border hover:shadow-xl hover:-translate-y-1 transition-all duration-300"
-                    variants={fadeInUp}
-                    initial="hidden"
-                    whileInView="visible"
-                    transition={{ duration: 0.5, delay: idx * 0.08 }}
-                    viewport={{ once: true }}
-                  >
-                    <div className="relative aspect-video overflow-hidden bg-glacier-dark/10">
-                      <img
-                        src={clip.image}
-                        alt={clip.title}
-                        loading="lazy"
-                        className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
-                      />
-                      <div className="absolute inset-0 bg-glacier-dark/20 group-hover:bg-glacier-dark/40 transition-colors duration-300" />
-                      <div className="absolute inset-0 flex items-center justify-center">
-                        <div className="bg-white/20 backdrop-blur-md p-3.5 rounded-full border border-white/40 group-hover:scale-110 transition-transform duration-300">
-                          <FaPlayCircle className="text-white text-2xl" aria-hidden="true" />
-                        </div>
-                      </div>
-                      {!clip.driveUrl && (
-                        <span className="absolute top-3 right-3">
-                          <PendingBadge>Coming soon</PendingBadge>
-                        </span>
-                      )}
-                    </div>
-                    <div className="p-5">
-                      <h4 className="font-bold text-glacier-dark">{clip.title}</h4>
-                      <p className="text-sm text-glacier-foreground mt-1">{clip.description}</p>
-                    </div>
-                  </CardTag>
-                );
-              })}
-            </div>
+            <GalleryGrid items={maps} onSelect={setLightbox} columns="md:grid-cols-3" />
           </div>
         </motion.section>
 
